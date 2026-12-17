@@ -1,0 +1,28 @@
+{
+  "tool": "incident-response-communications-readiness-checker",
+  "version": "1.0.0",
+  "title": "Incident Response Communications Readiness Checker",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "incident-team-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "incident-team-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "incident-team-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

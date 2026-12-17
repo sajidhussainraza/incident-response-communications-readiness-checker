@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "incident_teams": [
+    {
+      "id": "incident-team-1",
+      "criticality": "critical",
+      "out_of_band_channel_ready": true,
+      "contact_tree_current": true,
+      "status_page_control": true,
+      "regulator_clocks_mapped": true,
+      "spokesperson_trained": true,
+      "templates_preapproved": true,
+      "internal_update_cadence": true,
+      "comms_log_maintained": true
+    },
+    {
+      "id": "incident-team-2",
+      "criticality": "high",
+      "out_of_band_channel_ready": true,
+      "contact_tree_current": true,
+      "status_page_control": true,
+      "regulator_clocks_mapped": true,
+      "spokesperson_trained": true,
+      "templates_preapproved": true,
+      "internal_update_cadence": true,
+      "comms_log_maintained": true
+    },
+    {
+      "id": "incident-team-3",
+      "criticality": "medium",
+      "out_of_band_channel_ready": true,
+      "contact_tree_current": true,
+      "status_page_control": true,
+      "regulator_clocks_mapped": true,
+      "spokesperson_trained": true,
+      "templates_preapproved": true,
+      "internal_update_cadence": true,
+      "comms_log_maintained": true
+    }
+  ]
+}

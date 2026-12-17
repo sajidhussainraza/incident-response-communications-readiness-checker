@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,incident-team-1,out_of_band_channel_ready,No out-of-band channel,Attackers reading email read your response plan.,Maintain a tested out-of-band channel for incidents.,48.5,D,UNGUARDED
+critical,incident-team-2,contact_tree_current,Contact tree not current,Dead phone numbers stall the first hour.,Verify the contact tree quarterly with a call drill.,48.5,D,UNGUARDED
+critical,incident-team-3,out_of_band_channel_ready,No out-of-band channel,Attackers reading email read your response plan.,Maintain a tested out-of-band channel for incidents.,48.5,D,UNGUARDED
+high,incident-team-1,spokesperson_trained,Spokesperson not trained,Untrained quotes become the headline.,Train and roster at least two spokespeople.,48.5,D,UNGUARDED
+high,incident-team-1,status_page_control,Status page control unclear,Nobody able to post updates means rumours fill the gap.,Name status-page owners and test posting access.,48.5,D,UNGUARDED
+high,incident-team-2,regulator_clocks_mapped,Regulator notification clocks not mapped,Missed 72-hour clocks turn incidents into violations.,"Map notification duties, clocks and approvers.",48.5,D,UNGUARDED
+high,incident-team-3,spokesperson_trained,Spokesperson not trained,Untrained quotes become the headline.,Train and roster at least two spokespeople.,48.5,D,UNGUARDED
+high,incident-team-3,status_page_control,Status page control unclear,Nobody able to post updates means rumours fill the gap.,Name status-page owners and test posting access.,48.5,D,UNGUARDED
+medium,incident-team-1,internal_update_cadence,Internal update cadence undefined,Staff improvise answers without a cadence.,Set an internal update rhythm for major incidents.,48.5,D,UNGUARDED
+medium,incident-team-2,templates_preapproved,Message templates not pre-approved,Legal review from scratch delays every update.,"Pre-approve holding, update and closure templates.",48.5,D,UNGUARDED
+medium,incident-team-3,internal_update_cadence,Internal update cadence undefined,Staff improvise answers without a cadence.,Set an internal update rhythm for major incidents.,48.5,D,UNGUARDED
+low,incident-team-2,comms_log_maintained,Communications log not maintained,Unlogged statements cannot be corrected or defended.,Log every external statement with time and approver.,48.5,D,UNGUARDED

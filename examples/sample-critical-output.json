@@ -1,0 +1,221 @@
+{
+  "tool": "incident-response-communications-readiness-checker",
+  "version": "1.0.0",
+  "title": "Incident Response Communications Readiness Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "incident-team-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "incident-team-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "incident-team-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "incident-team-1",
+      "id": "contact_tree_current",
+      "title": "Contact tree not current",
+      "detail": "Dead phone numbers stall the first hour.",
+      "fix": "Verify the contact tree quarterly with a call drill."
+    },
+    {
+      "severity": "critical",
+      "subject": "incident-team-1",
+      "id": "out_of_band_channel_ready",
+      "title": "No out-of-band channel",
+      "detail": "Attackers reading email read your response plan.",
+      "fix": "Maintain a tested out-of-band channel for incidents."
+    },
+    {
+      "severity": "critical",
+      "subject": "incident-team-2",
+      "id": "contact_tree_current",
+      "title": "Contact tree not current",
+      "detail": "Dead phone numbers stall the first hour.",
+      "fix": "Verify the contact tree quarterly with a call drill."
+    },
+    {
+      "severity": "critical",
+      "subject": "incident-team-2",
+      "id": "out_of_band_channel_ready",
+      "title": "No out-of-band channel",
+      "detail": "Attackers reading email read your response plan.",
+      "fix": "Maintain a tested out-of-band channel for incidents."
+    },
+    {
+      "severity": "critical",
+      "subject": "incident-team-3",
+      "id": "contact_tree_current",
+      "title": "Contact tree not current",
+      "detail": "Dead phone numbers stall the first hour.",
+      "fix": "Verify the contact tree quarterly with a call drill."
+    },
+    {
+      "severity": "critical",
+      "subject": "incident-team-3",
+      "id": "out_of_band_channel_ready",
+      "title": "No out-of-band channel",
+      "detail": "Attackers reading email read your response plan.",
+      "fix": "Maintain a tested out-of-band channel for incidents."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-1",
+      "id": "regulator_clocks_mapped",
+      "title": "Regulator notification clocks not mapped",
+      "detail": "Missed 72-hour clocks turn incidents into violations.",
+      "fix": "Map notification duties, clocks and approvers."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-1",
+      "id": "spokesperson_trained",
+      "title": "Spokesperson not trained",
+      "detail": "Untrained quotes become the headline.",
+      "fix": "Train and roster at least two spokespeople."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-1",
+      "id": "status_page_control",
+      "title": "Status page control unclear",
+      "detail": "Nobody able to post updates means rumours fill the gap.",
+      "fix": "Name status-page owners and test posting access."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-2",
+      "id": "regulator_clocks_mapped",
+      "title": "Regulator notification clocks not mapped",
+      "detail": "Missed 72-hour clocks turn incidents into violations.",
+      "fix": "Map notification duties, clocks and approvers."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-2",
+      "id": "spokesperson_trained",
+      "title": "Spokesperson not trained",
+      "detail": "Untrained quotes become the headline.",
+      "fix": "Train and roster at least two spokespeople."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-2",
+      "id": "status_page_control",
+      "title": "Status page control unclear",
+      "detail": "Nobody able to post updates means rumours fill the gap.",
+      "fix": "Name status-page owners and test posting access."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-3",
+      "id": "regulator_clocks_mapped",
+      "title": "Regulator notification clocks not mapped",
+      "detail": "Missed 72-hour clocks turn incidents into violations.",
+      "fix": "Map notification duties, clocks and approvers."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-3",
+      "id": "spokesperson_trained",
+      "title": "Spokesperson not trained",
+      "detail": "Untrained quotes become the headline.",
+      "fix": "Train and roster at least two spokespeople."
+    },
+    {
+      "severity": "high",
+      "subject": "incident-team-3",
+      "id": "status_page_control",
+      "title": "Status page control unclear",
+      "detail": "Nobody able to post updates means rumours fill the gap.",
+      "fix": "Name status-page owners and test posting access."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-1",
+      "id": "internal_update_cadence",
+      "title": "Internal update cadence undefined",
+      "detail": "Staff improvise answers without a cadence.",
+      "fix": "Set an internal update rhythm for major incidents."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-1",
+      "id": "templates_preapproved",
+      "title": "Message templates not pre-approved",
+      "detail": "Legal review from scratch delays every update.",
+      "fix": "Pre-approve holding, update and closure templates."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-2",
+      "id": "internal_update_cadence",
+      "title": "Internal update cadence undefined",
+      "detail": "Staff improvise answers without a cadence.",
+      "fix": "Set an internal update rhythm for major incidents."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-2",
+      "id": "templates_preapproved",
+      "title": "Message templates not pre-approved",
+      "detail": "Legal review from scratch delays every update.",
+      "fix": "Pre-approve holding, update and closure templates."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-3",
+      "id": "internal_update_cadence",
+      "title": "Internal update cadence undefined",
+      "detail": "Staff improvise answers without a cadence.",
+      "fix": "Set an internal update rhythm for major incidents."
+    },
+    {
+      "severity": "medium",
+      "subject": "incident-team-3",
+      "id": "templates_preapproved",
+      "title": "Message templates not pre-approved",
+      "detail": "Legal review from scratch delays every update.",
+      "fix": "Pre-approve holding, update and closure templates."
+    },
+    {
+      "severity": "low",
+      "subject": "incident-team-1",
+      "id": "comms_log_maintained",
+      "title": "Communications log not maintained",
+      "detail": "Unlogged statements cannot be corrected or defended.",
+      "fix": "Log every external statement with time and approver."
+    },
+    {
+      "severity": "low",
+      "subject": "incident-team-2",
+      "id": "comms_log_maintained",
+      "title": "Communications log not maintained",
+      "detail": "Unlogged statements cannot be corrected or defended.",
+      "fix": "Log every external statement with time and approver."
+    },
+    {
+      "severity": "low",
+      "subject": "incident-team-3",
+      "id": "comms_log_maintained",
+      "title": "Communications log not maintained",
+      "detail": "Unlogged statements cannot be corrected or defended.",
+      "fix": "Log every external statement with time and approver."
+    }
+  ]
+}

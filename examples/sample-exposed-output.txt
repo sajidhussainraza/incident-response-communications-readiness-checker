@@ -1,0 +1,50 @@
+Incident Response Communications Readiness Checker
+==================================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - incident-team-1: 46.0/100 (critical)
+  - incident-team-2: 54.0/100 (high)
+  - incident-team-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] incident-team-1: No out-of-band channel
+  Attackers reading email read your response plan.
+  Fix: Maintain a tested out-of-band channel for incidents.
+[CRITICAL] incident-team-2: Contact tree not current
+  Dead phone numbers stall the first hour.
+  Fix: Verify the contact tree quarterly with a call drill.
+[CRITICAL] incident-team-3: No out-of-band channel
+  Attackers reading email read your response plan.
+  Fix: Maintain a tested out-of-band channel for incidents.
+[HIGH] incident-team-1: Spokesperson not trained
+  Untrained quotes become the headline.
+  Fix: Train and roster at least two spokespeople.
+[HIGH] incident-team-1: Status page control unclear
+  Nobody able to post updates means rumours fill the gap.
+  Fix: Name status-page owners and test posting access.
+[HIGH] incident-team-2: Regulator notification clocks not mapped
+  Missed 72-hour clocks turn incidents into violations.
+  Fix: Map notification duties, clocks and approvers.
+[HIGH] incident-team-3: Spokesperson not trained
+  Untrained quotes become the headline.
+  Fix: Train and roster at least two spokespeople.
+[HIGH] incident-team-3: Status page control unclear
+  Nobody able to post updates means rumours fill the gap.
+  Fix: Name status-page owners and test posting access.
+[MEDIUM] incident-team-1: Internal update cadence undefined
+  Staff improvise answers without a cadence.
+  Fix: Set an internal update rhythm for major incidents.
+[MEDIUM] incident-team-2: Message templates not pre-approved
+  Legal review from scratch delays every update.
+  Fix: Pre-approve holding, update and closure templates.
+[MEDIUM] incident-team-3: Internal update cadence undefined
+  Staff improvise answers without a cadence.
+  Fix: Set an internal update rhythm for major incidents.
+[LOW] incident-team-2: Communications log not maintained
+  Unlogged statements cannot be corrected or defended.
+  Fix: Log every external statement with time and approver.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
